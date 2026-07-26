@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>App Finder</title>
+
+<style>
+
+body{
+background:#121212;
+font-family:Arial;
+color:white;
+text-align:center;
+margin:0;
+}
+
+header{
+background:#00c853;
+padding:25px;
+}
+
+input{
+width:60%;
+padding:15px;
+font-size:18px;
+border-radius:30px;
+border:none;
+margin-top:30px;
+}
+
+button{
+padding:15px 30px;
+font-size:18px;
+background:#00c853;
+color:white;
+border:none;
+border-radius:30px;
+cursor:pointer;
+margin:20px;
+}
+
+button:hover{
+background:#00a844;
+}
+
+table{
+margin:auto;
+margin-top:30px;
+border-collapse:collapse;
+width:90%;
+}
+
+th{
+background:#00c853;
+padding:15px;
+}
+
+td{
+background:#222;
+padding:15px;
+}
+
+a{
+color:#00ff99;
+text-decoration:none;
+font-weight:bold;
+}
+
+footer{
+margin-top:40px;
+padding:20px;
+background:#1d1d1d;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>📱 APP FINDER</h1>
+
+<p>Busca cualquier aplicación o juego en Google Play Store</p>
+
+</header>
+
+<input
+type="text"
+id="app"
+placeholder="Ejemplo: WhatsApp, CapCut, Roblox">
+
+<br>
+
+<button onclick="buscar()">
+
+🔍 Buscar en Play Store
+
+</button>
+
+<h2>Aplicaciones Populares</h2>
+
+<table border="1">
+
+<tr>
+
+<th>Aplicación</th>
+
+<th>Abrir</th>
+
+</tr>
+
+<tr>
+
+<td>WhatsApp</td>
+
+<td><a href="https://play.google.com/store/search?q=WhatsApp&c=apps" target="_blank">Abrir</a></td>
+
+</tr>
+
+<tr>
+
+<td>Facebook</td>
+
+<td><a href="https://play.google.com/store/search?q=Facebook&c=apps" target="_blank">Abrir</a></td>
+
+</tr>
+
+<tr>
+
+<td>Instagram</td>
+
+<td><a href="https://play.google.com/store/search?q=Instagram&c=apps" target="_blank">Abrir</a></td>
+
+</tr>
+
+<tr>
+
+<td>TikTok</td>
+
+<td><a href="https://play.google.com/store/search?q=TikTok&c=apps" target="_blank">Abrir</a></td>
+
+</tr>
+
+<tr>
+
+<td>CapCut</td>
+
+<td><a href="https://play.google.com/store/search?q=CapCut&c=apps" target="_blank">Abrir</a></td>
+
+</tr>
+
+<tr>
+
+<td>Discord</td>
+
+<td><a href="https://play.google.com/store/search?q=Discord&c=apps" target="_blank">Abrir</a></td>
+
+</tr>
+
+<tr>
+
+<td>Spotify</td>
+
+<td><a href="https://play.google.com/store/search?q=Spotify&c=apps" target="_blank">Abrir</a></td>
+
+</tr>
+
+<tr>
+
+<td>Telegram</td>
+
+<td><a href="https://play.google.com/store/search?q=Telegram&c=apps" target="_blank">Abrir</a></td>
+
+</tr>
+
+<tr>
+
+<td>Netflix</td>
+
+<td><a href="https://play.google.com/store/search?q=Netflix&c=apps" target="_blank">Abrir</a></td>
+
+</tr>
+
+<tr>
+
+<td>YouTube</td>
+
+<td><a href="https://play.google.com/store/search?q=YouTube&c=apps" target="_blank">Abrir</a></td>
+
+</tr>
+
+<tr>
+
+<td>Roblox</td>
+
+<td><a href="https://play.google.com/store/search?q=Roblox&c=apps" target="_blank">Abrir</a></td>
+
+</tr>
+
+<tr>
+
+<td>Minecraft</td>
+
+<td><a href="https://play.google.com/store/search?q=Minecraft&c=apps" target="_blank">Abrir</a></td>
+
+</tr>
+
+<tr>
+
+<td>Free Fire</td>
+
+<td><a href="https://play.google.com/store/search?q=Free%20Fire&c=apps" target="_blank">Abrir</a></td>
+
+</tr>
+
+<tr>
+
+<td>Brawl Stars</td>
+
+<td><a href="https://play.google.com/store/search?q=Brawl%20Stars&c=apps" target="_blank">Abrir</a></td>
+
+</tr>
+
+<tr>
+
+<td>Clash Royale</td>
+
+<td><a href="https://play.google.com/store/search?q=Clash%20Royale&c=apps" target="_blank">Abrir</a></td>
+
+</tr>
+
+<tr>
+
+<td>Clash of Clans</td>
+
+<td><a href="https://play.google.com/store/search?q=Clash%20of%20Clans&c=apps" target="_blank">Abrir</a></td>
+
+</tr>
+
+</table>
+
+<footer>
+
+Proyecto HTML - App Finder 2026
+
+</footer>
+
+<script>
+
+function buscar(){
+
+var app=document.getElementById("app").value;
+
+if(app==""){
+
+alert("Escribe una aplicación");
+
+return;
+
+}
+
+window.open("https://play.google.com/store/search?q="+encodeURIComponent(app)+"&c=apps","_blank");
+
+}
+
+document.getElementById("app").addEventListener("keypress",function(e){
+
+if(e.key==="Enter"){
+
+buscar();
+
+}
+
+});
+
+</script>
+
+</body>
+
+</html>
